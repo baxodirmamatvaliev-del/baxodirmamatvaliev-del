@@ -1,7 +1,3 @@
-
-
-
-
 <h1 align="center">Hey, I'm Leo! 👋</h1>
 
 <h3 align="center">Full-Stack Developer & AI Engineer</h3>
@@ -73,3 +69,7 @@ I'm a Full-Stack Developer and AI Engineer passionate about building scalable we
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
+
+
+
+
